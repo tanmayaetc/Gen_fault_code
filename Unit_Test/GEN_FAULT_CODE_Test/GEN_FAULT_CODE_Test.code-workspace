@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"nvm_driver_api.h": "c",
+			"user_defined_types.h": "c",
+			"fault_log.h": "c"
+		}
+	}
+}
